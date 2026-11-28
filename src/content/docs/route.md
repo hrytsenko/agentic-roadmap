@@ -20,7 +20,7 @@ For each milestone, go through these steps:
 
 ## Milestones
 
-### Guide
+### Guide agents
 
 Build with agents interactively, guiding each step and checking each output.
 
@@ -28,7 +28,7 @@ Build with agents interactively, guiding each step and checking each output.
 - Engineering: [Personal productivity](../practices/engineering/#personal-productivity)
 - Evaluation: [Prompt outputs](../practices/evaluation/#prompt-outputs)
 
-### Scale
+### Scale with agents
 
 Extend what agents can do, share it with the team, and give agents feedback on their own output.
 
@@ -36,7 +36,7 @@ Extend what agents can do, share it with the team, and give agents feedback on t
 - Engineering: [Team productivity](../practices/engineering/#team-productivity)
 - Evaluation: [Workflow outcomes](../practices/evaluation/#workflow-outcomes)
 
-### Delegate
+### Delegate to agents
 
 Run agents unattended, monitor and score their work rather than guide it, and coordinate agents on larger tasks.
 

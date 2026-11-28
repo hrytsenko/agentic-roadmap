@@ -29,9 +29,9 @@ Expose and secure tools and data.
 
 ### Infrastructure
 
-Share and govern capabilities.
+Share and govern capabilities across the organization.
 
-- Marketplaces and plugins to distribute skills and servers.
+- Marketplaces to distribute skills and servers as plugins.
 - Gateways to centralize access, policy, and audit for MCP servers.
 - Scanners to vet skills and servers against supply-chain risks.
 
