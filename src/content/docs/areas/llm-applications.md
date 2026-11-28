@@ -31,7 +31,6 @@ Integrate applications with models.
 
 Run applications in production.
 
-- Provider-agnostic SDKs to let users choose their models.
 - Gateways to control access, budgets, and fallbacks across providers.
 - Self-hosted models to meet data sovereignty and cost constraints.
 - Vector stores to index and search data for retrieval.
@@ -52,7 +51,6 @@ Platform APIs:
 Infrastructure tools:
 
 - [LiteLLM](https://docs.litellm.ai/docs/)
-- [OpenRouter](https://openrouter.ai/docs/quickstart)
 - [Ollama](https://ollama.com/)
 - [Qdrant](https://qdrant.tech/documentation/)
 
