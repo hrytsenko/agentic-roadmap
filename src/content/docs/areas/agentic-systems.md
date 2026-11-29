@@ -50,8 +50,8 @@ Agent SDKs:
 
 Minimal agents:
 
-- [Pi](https://pi.dev/docs/latest)
-- [mini-SWE-agent](https://mini-swe-agent.com/latest/)
+- [Pi](https://pi.dev/)
+- [mini-SWE-agent](https://mini-swe-agent.com/)
 
 Infrastructure tools:
 
@@ -61,7 +61,7 @@ Infrastructure tools:
 
 Open standards:
 
-- [Agent2Agent](https://a2a-protocol.org/latest/)
+- [Agent2Agent](https://a2a-protocol.org/)
 
 Security frameworks:
 

@@ -50,9 +50,9 @@ Platform APIs:
 
 Infrastructure tools:
 
-- [LiteLLM](https://docs.litellm.ai/docs/)
+- [LiteLLM](https://www.litellm.ai/)
 - [Ollama](https://ollama.com/)
-- [Qdrant](https://qdrant.tech/documentation/)
+- [Qdrant](https://qdrant.tech/)
 
 Open standards:
 
