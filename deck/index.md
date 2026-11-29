@@ -61,7 +61,6 @@ Use agents for **team productivity**:
 - Use specification-driven development to steer agents with shared intent.
 - Share commands, skills, and hooks across the team to streamline workflows.
 - Apply verification gates and regression checks to validate agent changes.
-- Integrate agents into pipelines to review changes before human review.
 
 Use infrastructure to **share and govern capabilities across the organization**:
 
@@ -95,7 +94,6 @@ Exercises:
 Use agents for **task delegation**:
 
 - Delegate bounded, verifiable tasks to autonomous agents.
-- Extend agents with specialized skills and external tools.
 - Control agent autonomy and blast radius.
 - Use scorers to triage changes for human review.
 
