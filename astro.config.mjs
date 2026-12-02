@@ -26,7 +26,6 @@ export default defineConfig({
 				{ slug: 'route' },
 				group('Areas', 'areas'),
 				group('Practices', 'practices'),
-				{ slug: 'environment' },
 			],
 		}),
 	],

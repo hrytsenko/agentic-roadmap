@@ -9,31 +9,17 @@ Build and run agentic systems.
 
 ## Topics
 
-### Agents
+- Agent definitions to declare instructions and capabilities.
+- Execution and sessions to run tasks and persist agent state.
+- Subagents and remote agents to delegate and hand off work.
+- Permissions and limits to bound agent autonomy and cost.
 
-Build and control autonomous agents.
-
-- Agent loop and stop conditions to drive tasks to completion.
-- Built-in tools and custom capabilities to let agents act.
-- Compaction and memory to sustain long-running work.
-- Hooks and human approvals to bound agent autonomy.
-
-### Orchestration
-
-Compose and coordinate agents on complex tasks.
-
-- Subagents and handoffs to delegate work with focused context.
-- Remote agents to collaborate across systems and vendors.
-- Shared state to coordinate work across agents.
-- Budgets and limits to cap cost and runtime.
-
-### Infrastructure
+## Infrastructure
 
 Run and monitor agents in production.
 
 - Sandboxes to isolate agent execution from hosts and networks.
-- Durable execution to resume long-running agents after failures.
-- Tracing to record agent trajectories for monitoring and audit.
+- Observability platforms to record agent trajectories for monitoring and audit.
 
 ## Exercises
 
@@ -56,7 +42,6 @@ Minimal agents:
 Infrastructure tools:
 
 - [OpenSandbox](https://open-sandbox.ai/)
-- [Temporal](https://temporal.io/)
 - [Phoenix](https://arize.com/docs/phoenix)
 
 Open standards:

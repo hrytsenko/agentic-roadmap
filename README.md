@@ -16,7 +16,6 @@ src/content/docs/
   practices/
     index.md       # practices overview
     <practice>.md  # practice page
-  environment.md   # environment notes
 deck/
   index.md         # slides
 ```

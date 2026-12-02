@@ -11,9 +11,9 @@ paginate: true
 
 The roadmap progresses from guiding agents to delegating to them. Each milestone covers one area and the matching level of each practice.
 
-- **Guide agents.** Build with agents interactively, guiding each step and checking each output.
+- **Guide agents.** Build with agents interactively, steering them with context and intent and checking each output.
 - **Scale with agents.** Extend what agents can do, share it with the team, and give agents feedback on their own output.
-- **Delegate to agents.** Run agents unattended, monitor and score their work rather than guide it, and coordinate agents on larger tasks.
+- **Delegate to agents.** Run agents unattended in engineering pipelines, monitor and verify their work rather than guide it, and coordinate agents on larger tasks.
 
 ---
 
@@ -21,17 +21,16 @@ The roadmap progresses from guiding agents to delegating to them. Each milestone
 
 # Guide agents
 
-Use agents for **personal productivity**:
+Context engineering:
 
-- Use agents to implement changes.
 - Use instruction files to guide agents with project conventions.
-- Use human-in-the-loop control to review and steer agent changes.
+- Use specification-driven development to steer agents with explicit intent.
 
-Use infrastructure to **run LLM applications in production**:
+Prompt evaluation:
 
-- **Gateways** to control access, budgets, and fallbacks across providers.
-- **Self-hosted models** to meet data sovereignty and cost constraints.
-- **Vector stores** to index and search data for retrieval.
+- Capture golden examples in evaluation datasets.
+- Check responses with code-based and model-based graders.
+- Test resilience to prompt injection with adversarial inputs.
 
 ---
 
@@ -41,14 +40,15 @@ Use infrastructure to **run LLM applications in production**:
 
 Topics:
 
-- **Context engineering.** Assemble context for model invocation. Learn system instructions, prompt templates, retrieval, and guardrails.
-- **LLM platforms.** Integrate applications with models. Learn conversation state, structured outputs, tool calling, and error handling.
-- **Evaluation.** Evaluate prompt outputs. Learn evaluation datasets, code-based and model-based graders, and prompt injection testing.
+- **System instructions and conversations** to interact with models.
+- **Structured outputs** to enable machine-to-machine integrations.
+- **Tool calling** to trigger external actions and fetch live data.
+- **Guardrails and error handling** to manage untrusted content and failed responses.
 
-Exercises:
+Infrastructure:
 
-- Build an LLM application that uses retrieval and custom tools.
-- Route an LLM application through a gateway to a self-hosted model.
+- **Gateways** to control access, budgets, and fallbacks across providers.
+- **Inference servers** to run self-hosted models.
 
 ---
 
@@ -56,17 +56,16 @@ Exercises:
 
 # Scale with agents
 
-Use agents for **team productivity**:
+Harness engineering:
 
-- Use specification-driven development to steer agents with shared intent.
 - Share commands, skills, and hooks across the team to streamline workflows.
 - Apply verification gates and regression checks to validate agent changes.
 
-Use infrastructure to **share and govern capabilities across the organization**:
+Workflow evaluation:
 
-- **Marketplaces** to distribute skills and servers as plugins.
-- **Gateways** to centralize access, policy, and audit for MCP servers.
-- **Scanners** to vet skills and servers against supply-chain risks.
+- Detect drift in outcome quality with regression suites.
+- Grade multi-step workflow outcomes against external rubrics.
+- Test resilience to indirect prompt injection with adversarial tasks.
 
 ---
 
@@ -76,14 +75,15 @@ Use infrastructure to **share and govern capabilities across the organization**:
 
 Topics:
 
-- **Agent skills.** Develop and package reusable workflows. Learn descriptions, instructions, progressive disclosure, and scripts.
-- **MCP servers.** Expose and secure tools and data. Learn tools and resources, tool descriptions and schemas, local and remote servers, and authorization.
-- **Evaluation.** Evaluate workflow outcomes. Learn regression suites, external rubrics, and indirect prompt injection testing.
+- **Agent skills** to package procedures and domain knowledge.
+- **MCP servers** to expose tools and resources from external systems.
+- **Retrieval** to ground agents in relevant external data.
+- **Identity and access control** to secure tools and data.
 
-Exercises:
+Infrastructure:
 
-- Build an agent skill and distribute it as a plugin.
-- Build an MCP server and connect it to an agent through a gateway.
+- **Registries** to publish and discover skills and servers.
+- **Vector stores** to index and search data for retrieval.
 
 ---
 
@@ -91,17 +91,16 @@ Exercises:
 
 # Delegate to agents
 
-Use agents for **task delegation**:
+Factory engineering:
 
-- Delegate bounded, verifiable tasks to autonomous agents.
-- Control agent autonomy and blast radius.
-- Use scorers to triage changes for human review.
+- Build agent pipelines to review changes and investigate incidents.
+- Delegate bounded, verifiable tasks for autonomous implementation.
 
-Use infrastructure to **run and monitor agents in production**:
+Trajectory evaluation:
 
-- **Sandboxes** to isolate agent execution from hosts and networks.
-- **Durable execution** to resume long-running agents after failures.
-- **Tracing** to record agent trajectories for monitoring and audit.
+- Detect drift in agent behavior from trajectory transcripts.
+- Guide self-critique and verify task completion with internal rubrics.
+- Probe for misuse, policy bypass, and autonomous misbehavior through red-teaming.
 
 ---
 
@@ -111,11 +110,12 @@ Use infrastructure to **run and monitor agents in production**:
 
 Topics:
 
-- **Agents.** Build and control autonomous agents. Learn the agent loop and stop conditions, built-in tools and custom capabilities, compaction and memory, and hooks and human approvals.
-- **Orchestration.** Compose and coordinate agents on complex tasks. Learn subagents and handoffs, remote agents, shared state, and budgets and limits.
-- **Evaluation.** Evaluate agent behaviors. Learn drift detection from trajectory transcripts, internal rubrics for self-critique, and red-teaming.
+- **Agent definitions** to declare instructions and capabilities.
+- **Execution and sessions** to run tasks and persist agent state.
+- **Subagents and remote agents** to delegate and hand off work.
+- **Permissions and limits** to bound agent autonomy and cost.
 
-Exercises:
+Infrastructure:
 
-- Build an agent with custom capabilities and run it in a sandbox.
-- Coordinate two agents on a task and trace their trajectories.
+- **Sandboxes** to isolate agent execution from hosts and networks.
+- **Observability platforms** to record agent trajectories for monitoring and audit.

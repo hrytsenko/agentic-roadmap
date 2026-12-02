@@ -9,8 +9,6 @@ Follow the milestones in order, keeping earlier ones in use. At every milestone,
 
 ## Approach
 
-Set up the [environment](../environment/) before the first milestone.
-
 For each milestone, go through these steps:
 
 1. Learn the area topics to gain a broad understanding.
@@ -22,24 +20,24 @@ For each milestone, go through these steps:
 
 ### Guide agents
 
-Build with agents interactively, guiding each step and checking each output.
+Build with agents interactively, steering them with context and intent and checking each output.
 
 - Area: [LLM applications](../areas/llm-applications/)
-- Engineering: [Personal productivity](../practices/engineering/#personal-productivity)
-- Evaluation: [Prompt outputs](../practices/evaluation/#prompt-outputs)
+- Engineering: [Context](../practices/engineering/#context)
+- Evaluation: [Prompts](../practices/evaluation/#prompts)
 
 ### Scale with agents
 
 Extend what agents can do, share it with the team, and give agents feedback on their own output.
 
 - Area: [Agent capabilities](../areas/agent-capabilities/)
-- Engineering: [Team productivity](../practices/engineering/#team-productivity)
-- Evaluation: [Workflow outcomes](../practices/evaluation/#workflow-outcomes)
+- Engineering: [Harness](../practices/engineering/#harness)
+- Evaluation: [Workflows](../practices/evaluation/#workflows)
 
 ### Delegate to agents
 
-Run agents unattended, monitor and score their work rather than guide it, and coordinate agents on larger tasks.
+Run agents unattended in engineering pipelines, monitor and verify their work rather than guide it, and coordinate agents on larger tasks.
 
 - Area: [Agentic systems](../areas/agentic-systems/)
-- Engineering: [Task delegation](../practices/engineering/#task-delegation)
-- Evaluation: [Agent behaviors](../practices/evaluation/#agent-behaviors)
+- Engineering: [Factory](../practices/engineering/#factory)
+- Evaluation: [Trajectories](../practices/evaluation/#trajectories)

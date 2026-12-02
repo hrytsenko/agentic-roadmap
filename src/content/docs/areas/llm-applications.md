@@ -9,35 +9,21 @@ Build and run LLM-powered applications.
 
 ## Topics
 
-### Context engineering
-
-Assemble context for model invocation.
-
-- System instructions to steer model behavior.
-- Templates to assemble static and dynamic content.
-- Retrieval to ground responses in relevant external data.
-- Trust boundaries and guardrails to handle untrusted content.
-
-### LLM platforms
-
-Integrate applications with models.
-
-- Conversation state to manage model interactions.
+- System instructions and conversations to interact with models.
 - Structured outputs to enable machine-to-machine integrations.
 - Tool calling to trigger external actions and fetch live data.
-- Error handling to manage refusals and malformed responses.
+- Guardrails and error handling to manage untrusted content and failed responses.
 
-### Infrastructure
+## Infrastructure
 
 Run applications in production.
 
 - Gateways to control access, budgets, and fallbacks across providers.
-- Self-hosted models to meet data sovereignty and cost constraints.
-- Vector stores to index and search data for retrieval.
+- Inference servers to run self-hosted models.
 
 ## Exercises
 
-- Build an LLM application that uses retrieval and custom tools.
+- Build an LLM application that uses structured outputs and custom tools.
 - Route an LLM application through a gateway to a self-hosted model.
 
 ## Resources
@@ -52,7 +38,6 @@ Infrastructure tools:
 
 - [LiteLLM](https://www.litellm.ai/)
 - [Ollama](https://ollama.com/)
-- [Qdrant](https://qdrant.tech/)
 
 Open standards:
 

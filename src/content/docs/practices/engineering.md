@@ -1,43 +1,38 @@
 ---
 title: Engineering
-description: Use agents to increase productivity, from personal assistance to bounded delegation.
+description: Use agents to increase productivity, from context engineering to agent factories.
 sidebar:
   order: 1
 ---
 
-Use agents to increase productivity, from personal assistance to bounded delegation.
+Use agents to increase productivity, from context engineering to agent factories.
 
-## Levels
+## Context
 
-### Personal productivity
-
-Adopt agents as interactive development assistants. Direct their work with focused prompts and relevant context. Capture project conventions, architectural decisions, and expectations in instruction files so agents start with the right context. Work in small, reversible steps, inspecting and refining proposed changes as you go.
+Give agents the context and intent they need to work on your project. Capture project conventions, architectural decisions, and expectations in instruction files so agents start with the right context. Shift from ad hoc prompts to specifications that define requirements, guide implementation, and track progress. Work in small, reversible steps, reviewing and steering agent changes as you go.
 
 Capabilities:
 
-- Use agents to implement changes.
 - Use instruction files to guide agents with project conventions.
-- Use human-in-the-loop control to review and steer agent changes.
+- Use specification-driven development to steer agents with explicit intent.
 
-### Team productivity
+## Harness
 
-Establish explicit, reusable workflows for agents. Shift from ad hoc prompts to specifications that define requirements, guide implementation, and track progress. Use commands and skills to standardize recurring work, and hooks to enforce guardrails on agent actions. Give agents fast feedback through verification gates and regression checks as they work through specification tasks.
+Shape what agents can do and how their work is checked. Equip their environment with widely adopted runtimes, package managers, and CLI tools, since agents already know them and people can rerun their commands. Use commands and skills to standardize recurring work, and hooks to enforce guardrails on agent actions. Give agents fast feedback through verification gates and regression checks as they work. Share the harness across the team so every agent works the same way.
 
 Capabilities:
 
-- Use specification-driven development to steer agents with shared intent.
 - Share commands, skills, and hooks across the team to streamline workflows.
 - Apply verification gates and regression checks to validate agent changes.
 
-### Task delegation
+## Factory
 
-Delegate engineering work to autonomous agents. Decompose larger goals into bounded, verifiable tasks with defined outcomes, constraints, and acceptance criteria. Constrain what agents can access and modify to keep their autonomy and blast radius under control. Score completed work to prioritize human review and streamline approval.
+Build agent pipelines that take on engineering work unattended. Start with the best-supported cases: reviewing changes, investigating incidents, and implementing tasks. Decompose larger goals into bounded, verifiable tasks with defined outcomes, constraints, and acceptance criteria, so agents can complete them without guidance and people can approve the results.
 
 Capabilities:
 
-- Delegate bounded, verifiable tasks to autonomous agents.
-- Control agent autonomy and blast radius.
-- Use scorers to triage changes for human review.
+- Build agent pipelines to review changes and investigate incidents.
+- Delegate bounded, verifiable tasks for autonomous implementation.
 
 ## Resources
 
