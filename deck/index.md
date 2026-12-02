@@ -13,7 +13,7 @@ The roadmap progresses from guiding agents to delegating to them. Each milestone
 
 - **Guide agents.** Build with agents interactively, steering them with context and intent and checking each output.
 - **Scale with agents.** Extend what agents can do, share it with the team, and give agents feedback on their own output.
-- **Delegate to agents.** Run agents unattended in engineering pipelines, monitor and verify their work rather than guide it, and coordinate agents on larger tasks.
+- **Delegate to agents.** Run agents unattended in pipelines, monitor and verify their work, and coordinate agents on larger tasks.
 
 ---
 
@@ -116,3 +116,11 @@ Infrastructure:
 
 - Sandboxes to isolate agent execution from hosts and networks.
 - Observability platforms to monitor and audit agent trajectories.
+
+---
+
+# Takeaways
+
+- **Guide agents.** Learn to build and run LLM applications. Practice steering agents with instruction files and specifications, and detecting drift in prompt outputs.
+- **Scale with agents.** Learn to develop and share agent capabilities. Practice equipping agents with a shared harness, and grading workflow outcomes.
+- **Delegate to agents.** Learn to build and run agentic systems. Practice delegating work to agent factories, and detecting drift in agent behavior.

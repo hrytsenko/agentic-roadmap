@@ -27,7 +27,7 @@ Capabilities:
 
 ## Factory
 
-Build agent pipelines that take on engineering work unattended. Start with the best-supported cases: reviewing changes, investigating incidents, and implementing tasks. Decompose larger goals into bounded, verifiable tasks with defined outcomes, constraints, and acceptance criteria, so agents can complete them without guidance and people can approve the results.
+Build agent factories: pipelines that take on engineering work unattended. Start with the best-supported cases: reviewing changes, investigating incidents, and implementing tasks. Decompose larger goals into bounded, verifiable tasks with defined outcomes, constraints, and acceptance criteria, so agents can complete them without guidance and people can approve the results.
 
 Capabilities:
 

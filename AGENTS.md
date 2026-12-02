@@ -10,7 +10,7 @@ The route has cumulative milestones, each covering one area and the matching lev
 
 ## Deck
 
-The deck presents the roadmap, which people then follow on their own. It walks the route: an overview that describes the milestones, then for each milestone a slide with its engineering and evaluation capabilities, and a slide with its area topics and infrastructure, so every topic appears in one place only. A slide is not a copy of a page but serves the presentation: it can reword, summarize, and reorder the content, but it cannot contradict or extend it. When a slide needs something that the roadmap does not say, the roadmap changes first, and when the roadmap changes, the slides that depend on it change too.
+The deck presents the roadmap, which people then follow on their own. It walks the route: an overview that describes the milestones; for each milestone, a slide with its engineering and evaluation capabilities and a slide with its area topics and infrastructure, so every topic appears in one place only; and a closing slide with takeaways from each milestone. A slide is not a copy of a page but serves the presentation: it can reword, summarize, and reorder the content, but it cannot contradict or extend it. When a slide needs something that the roadmap does not say, the roadmap changes first, and when the roadmap changes, the slides that depend on it change too.
 
 ## Prose
 
