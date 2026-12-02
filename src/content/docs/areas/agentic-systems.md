@@ -9,6 +9,8 @@ Build and run agentic systems.
 
 ## Topics
 
+Build and coordinate autonomous agents.
+
 - Agent definitions to declare instructions and capabilities.
 - Execution and sessions to run tasks and persist agent state.
 - Subagents and remote agents to delegate and hand off work.
@@ -16,7 +18,7 @@ Build and run agentic systems.
 
 ## Infrastructure
 
-Run and monitor agents in production.
+Run, control, and monitor agents in production.
 
 - Sandboxes to isolate agent execution from hosts and networks.
 - Observability platforms to record agent trajectories for monitoring and audit.
@@ -33,11 +35,6 @@ Agent SDKs:
 - [Anthropic Agent SDK](https://code.claude.com/docs/en/agent-sdk/overview)
 - [OpenAI Agents SDK](https://openai.github.io/openai-agents-python/)
 - [Google ADK](https://adk.dev/)
-
-Minimal agents:
-
-- [Pi](https://pi.dev/)
-- [mini-SWE-agent](https://mini-swe-agent.com/)
 
 Infrastructure tools:
 

@@ -9,7 +9,9 @@ Build and run LLM-powered applications.
 
 ## Topics
 
-- System instructions and conversations to interact with models.
+Integrate applications with models.
+
+- System instructions and conversations to steer model behavior across turns.
 - Structured outputs to enable machine-to-machine integrations.
 - Tool calling to trigger external actions and fetch live data.
 - Guardrails and error handling to manage untrusted content and failed responses.

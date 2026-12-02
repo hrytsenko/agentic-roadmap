@@ -40,7 +40,7 @@ Prompt evaluation:
 
 Topics:
 
-- **System instructions and conversations** to interact with models.
+- **System instructions and conversations** to steer model behavior across turns.
 - **Structured outputs** to enable machine-to-machine integrations.
 - **Tool calling** to trigger external actions and fetch live data.
 - **Guardrails and error handling** to manage untrusted content and failed responses.

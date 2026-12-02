@@ -43,6 +43,11 @@ Coding agents:
 - [Google Antigravity](https://antigravity.google/docs/overview)
 - [OpenCode](https://opencode.ai/docs/)
 
+Minimal agents:
+
+- [Pi](https://pi.dev/)
+- [mini-SWE-agent](https://mini-swe-agent.com/)
+
 SDD frameworks:
 
 - [Spec Kit](https://github.github.com/spec-kit/)

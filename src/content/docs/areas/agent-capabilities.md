@@ -9,6 +9,8 @@ Develop and share reusable agent capabilities.
 
 ## Topics
 
+Extend what agents can do and know.
+
 - Agent skills to package procedures and domain knowledge.
 - MCP servers to expose tools and resources from external systems.
 - Retrieval to ground agents in relevant external data.
@@ -16,7 +18,7 @@ Develop and share reusable agent capabilities.
 
 ## Infrastructure
 
-Share capabilities and serve knowledge across the organization.
+Share capabilities and serve knowledge.
 
 - Registries to publish and discover skills and servers.
 - Vector stores to index and search data for retrieval.
