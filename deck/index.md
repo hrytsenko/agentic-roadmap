@@ -28,8 +28,7 @@ Context engineering:
 
 Prompt evaluation:
 
-- Capture golden examples in evaluation datasets.
-- Check responses with code-based and model-based graders.
+- Detect drift in output quality with regression suites.
 - Test resilience to prompt injection with adversarial inputs.
 
 ---
@@ -40,15 +39,15 @@ Prompt evaluation:
 
 Topics:
 
-- **System instructions and conversations** to steer model behavior across turns.
-- **Structured outputs** to enable machine-to-machine integrations.
-- **Tool calling** to trigger external actions and fetch live data.
-- **Guardrails and error handling** to manage untrusted content and failed responses.
+- System instructions and conversations to steer model behavior across turns.
+- Structured outputs to enable machine-to-machine integrations.
+- Tool calling to trigger external actions and fetch live data.
+- Guardrails and error handling to manage untrusted content and failed responses.
 
 Infrastructure:
 
-- **Gateways** to control access, budgets, and fallbacks across providers.
-- **Inference servers** to run self-hosted models.
+- Gateways to control access, budgets, and fallbacks across providers.
+- Inference servers to run self-hosted models.
 
 ---
 
@@ -63,8 +62,7 @@ Harness engineering:
 
 Workflow evaluation:
 
-- Detect drift in outcome quality with regression suites.
-- Grade multi-step workflow outcomes against external rubrics.
+- Grade multi-step workflow outcomes against rubrics.
 - Test resilience to indirect prompt injection with adversarial tasks.
 
 ---
@@ -75,15 +73,15 @@ Workflow evaluation:
 
 Topics:
 
-- **Agent skills** to package procedures and domain knowledge.
-- **MCP servers** to expose tools and resources from external systems.
-- **Retrieval** to ground agents in relevant external data.
-- **Identity and access control** to secure tools and data.
+- Skills to reuse workflows and domain knowledge.
+- MCP servers to connect agents to external tools.
+- Retrieval to ground agents in external data.
+- Access control to secure tools and data.
 
 Infrastructure:
 
-- **Registries** to publish and discover skills and servers.
-- **Vector stores** to index and search data for retrieval.
+- Registries to publish and discover skills and servers.
+- Vector stores to index and search data for retrieval.
 
 ---
 
@@ -94,13 +92,12 @@ Infrastructure:
 Factory engineering:
 
 - Build agent pipelines to review changes and investigate incidents.
-- Delegate bounded, verifiable tasks for autonomous implementation.
+- Delegate bounded, verifiable tasks for unattended implementation.
 
 Trajectory evaluation:
 
 - Detect drift in agent behavior from trajectory transcripts.
-- Guide self-critique and verify task completion with internal rubrics.
-- Probe for misuse, policy bypass, and autonomous misbehavior through red-teaming.
+- Probe for policy bypass and autonomous misbehavior through red-teaming.
 
 ---
 
@@ -110,12 +107,12 @@ Trajectory evaluation:
 
 Topics:
 
-- **Agent definitions** to declare instructions and capabilities.
-- **Execution and sessions** to run tasks and persist agent state.
-- **Subagents and remote agents** to delegate and hand off work.
-- **Permissions and limits** to bound agent autonomy and cost.
+- Agent definitions to declare instructions and capabilities.
+- Agent loops and sessions to run tasks and persist state.
+- Subagents and remote agents to delegate and hand off work.
+- Permissions and limits to bound agent autonomy and cost.
 
 Infrastructure:
 
-- **Sandboxes** to isolate agent execution from hosts and networks.
-- **Observability platforms** to record agent trajectories for monitoring and audit.
+- Sandboxes to isolate agent execution from hosts and networks.
+- Observability platforms to monitor and audit agent trajectories.

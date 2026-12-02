@@ -12,7 +12,7 @@ Build and run agentic systems.
 Build and coordinate autonomous agents.
 
 - Agent definitions to declare instructions and capabilities.
-- Execution and sessions to run tasks and persist agent state.
+- Agent loops and sessions to run tasks and persist state.
 - Subagents and remote agents to delegate and hand off work.
 - Permissions and limits to bound agent autonomy and cost.
 
@@ -21,7 +21,7 @@ Build and coordinate autonomous agents.
 Run, control, and monitor agents in production.
 
 - Sandboxes to isolate agent execution from hosts and networks.
-- Observability platforms to record agent trajectories for monitoring and audit.
+- Observability platforms to monitor and audit agent trajectories.
 
 ## Exercises
 

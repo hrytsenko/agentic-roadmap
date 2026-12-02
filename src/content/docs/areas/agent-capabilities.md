@@ -11,10 +11,10 @@ Develop and share reusable agent capabilities.
 
 Extend what agents can do and know.
 
-- Agent skills to package procedures and domain knowledge.
-- MCP servers to expose tools and resources from external systems.
-- Retrieval to ground agents in relevant external data.
-- Identity and access control to secure tools and data.
+- Skills to reuse workflows and domain knowledge.
+- MCP servers to connect agents to external tools.
+- Retrieval to ground agents in external data.
+- Access control to secure tools and data.
 
 ## Infrastructure
 
@@ -25,7 +25,7 @@ Share capabilities and serve knowledge.
 
 ## Exercises
 
-- Build an agent skill and publish it to a registry.
+- Build a skill and publish it to a registry.
 - Build an MCP server for agentic retrieval over a vector store.
 
 ## Resources

@@ -32,7 +32,7 @@ Build agent pipelines that take on engineering work unattended. Start with the b
 Capabilities:
 
 - Build agent pipelines to review changes and investigate incidents.
-- Delegate bounded, verifiable tasks for autonomous implementation.
+- Delegate bounded, verifiable tasks for unattended implementation.
 
 ## Resources
 
